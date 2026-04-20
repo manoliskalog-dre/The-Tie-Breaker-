@@ -88,7 +88,8 @@ For multi-option decisions:
 
 ## 📷 (Optional) Screenshots
 
-*Add screenshots or GIFs here to showcase the interface and outputs.*
+<img width="1319" height="764" alt="image" src="https://github.com/user-attachments/assets/1b67a5c6-ad7f-448e-9cb0-42eb8204567a" />
+
 
 ---
 
