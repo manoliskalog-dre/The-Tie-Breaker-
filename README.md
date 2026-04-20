@@ -64,7 +64,7 @@ For multi-option decisions:
 
 ## 🌐 Live Demo
 
-👉 https://ai.studio/apps/bea6a0d8-69f2-4de4-a8d1-5f0f7b5bcd75
+👉 https://ai.studio/apps/bea6a0d8-69f2-4de4-a8d1-5f0f7b5bcd75?fullscreenApplet=true
 
 ---
 
